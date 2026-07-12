@@ -1,0 +1,95 @@
+==========================================================
+        EMPLOYEE MANAGEMENT SYSTEM - SAMPLE DATA
+==========================================================
+
+Employee ID : EMP001
+Name        : Rahul Sharma
+Department  : Information Technology
+Position    : Software Engineer
+Salary      : 65000
+Join Date   : 2024-01-15
+
+----------------------------------------------------------
+
+Employee ID : EMP002
+Name        : Priya Verma
+Department  : Human Resources
+Position    : HR Executive
+Salary      : 55000
+Join Date   : 2023-08-10
+
+----------------------------------------------------------
+
+Employee ID : EMP003
+Name        : Arjun Reddy
+Department  : Finance
+Position    : Accountant
+Salary      : 60000
+Join Date   : 2022-11-25
+
+----------------------------------------------------------
+
+Employee ID : EMP004
+Name        : Sneha Patel
+Department  : Marketing
+Position    : Marketing Executive
+Salary      : 58000
+Join Date   : 2024-03-05
+
+----------------------------------------------------------
+
+Employee ID : EMP005
+Name        : Karan Mehta
+Department  : Sales
+Position    : Sales Manager
+Salary      : 72000
+Join Date   : 2021-09-18
+
+----------------------------------------------------------
+
+Employee ID : EMP006
+Name        : Ananya Gupta
+Department  : Information Technology
+Position    : Senior Developer
+Salary      : 90000
+Join Date   : 2020-06-30
+
+----------------------------------------------------------
+
+Employee ID : EMP007
+Name        : Vivek Kumar
+Department  : Operations
+Position    : Operations Manager
+Salary      : 85000
+Join Date   : 2022-02-14
+
+----------------------------------------------------------
+
+Employee ID : EMP008
+Name        : Neha Singh
+Department  : Customer Support
+Position    : Support Executive
+Salary      : 45000
+Join Date   : 2024-05-20
+
+----------------------------------------------------------
+
+Employee ID : EMP009
+Name        : Rohan Das
+Department  : Administration
+Position    : Office Administrator
+Salary      : 50000
+Join Date   : 2023-01-12
+
+----------------------------------------------------------
+
+Employee ID : EMP010
+Name        : Kavya Nair
+Department  : Research & Development
+Position    : Research Analyst
+Salary      : 78000
+Join Date   : 2022-10-08
+
+==========================================================
+Total Sample Employees : 10
+==========================================================
